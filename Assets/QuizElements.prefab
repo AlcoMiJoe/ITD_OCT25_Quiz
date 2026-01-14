@@ -43,6 +43,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2784399016960976598}
     m_Modifications:
+    - target: {fileID: 3129490891756791778, guid: 1158f209faa26477bbf6b995c437271e, type: 3}
+      propertyPath: m_ZMotion
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3129490891756791778, guid: 1158f209faa26477bbf6b995c437271e, type: 3}
+      propertyPath: m_LinearLimit.limit
+      value: 0.4
+      objectReference: {fileID: 0}
     - target: {fileID: 8714661941890118557, guid: 1158f209faa26477bbf6b995c437271e, type: 3}
       propertyPath: m_Name
       value: TableWithDrawers
