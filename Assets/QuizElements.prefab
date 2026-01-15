@@ -157,7 +157,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: Final Teleport
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7472590650909498154, guid: 24e6eda93ed3c4eb3b7beb891c88abcd, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
